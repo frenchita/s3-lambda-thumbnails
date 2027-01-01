@@ -1,0 +1,7 @@
+.git
+.aws-sam
+.env
+node_modules
+dist
+sample.png
+thumbnail.jpg
